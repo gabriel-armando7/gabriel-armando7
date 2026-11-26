@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Gabriel Armando! 👋
 
-<!--
-**gabriel-armando7/gabriel-armando7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Technology student at UFMS  
+💻 Aspiring IT Support and Infrastructure Professional
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an IT student interested in IT Support, Infrastructure, Computer Networks, Linux and Cybersecurity.
+
+I enjoy learning through practical projects and developing technical skills to solve real-world problems.
+
+## Technologies & Tools
+
+- **Operating Systems:** Windows, Linux (Ubuntu)
+- **Networking:** TCP/IP, DNS, DHCP, Wi-Fi
+- **Programming:** Python (currently learning)
+- **Databases:** SQL, SQLite (currently learning)
+- **Tools:** Git, GitHub, Excel
+
+## Currently Learning
+
+- Python programming
+- Linux administration
+- Computer networking
+- IT infrastructure
+- Cybersecurity fundamentals
+
+## Courses
+
+- Networking Basics — Cisco Networking Academy
+- NDG Linux Unhatched — Cisco Networking Academy
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/gabriel-armando-pereira-763513452/)
+- [GitHub](https://github.com/gabriel-armando7)
